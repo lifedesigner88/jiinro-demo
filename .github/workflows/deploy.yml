@@ -38,8 +38,13 @@ jobs:
       - name: Build
         run: GITHUB_PAGES=true pnpm build
 
-      - name: Add SPA fallback
-        run: cp dist/index.html dist/404.html
+      - name: Add static route fallbacks
+        run: |
+          cp dist/index.html dist/404.html
+          for route in demo1 demo1/summary demo1/detail demo0425 demo0425/questions demo0425/full-report; do
+            mkdir -p "dist/$route"
+            cp dist/index.html "dist/$route/index.html"
+          done
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
