@@ -1,0 +1,87 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Noto+Serif+KR:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap");
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
+@import "tailwindcss";
+
+@theme {
+  --color-primary-900: #16263c;
+  --color-primary-700: #243a56;
+  --color-primary-100: #dee3eb;
+
+  --color-gold-600: #8a6a35;
+  --color-gold-100: #c9b285;
+
+  --color-brandsky-500: #6b8fb5;
+  --color-brandsky-100: #e5edf5;
+
+  --color-ink-900: #2a2520;
+  --color-ink-600: #6b5f52;
+  --color-ink-400: #9b8f7e;
+  --color-ink-200: #c4b89e;
+
+  --color-paper: #e6dcc8;
+  --color-paper-elevated: #ede5d3;
+  --color-paper-deep: #d9cdb4;
+
+  --color-success: #2e7d5b;
+  --color-warning: #c87f2e;
+  --color-brand-error: #b8453a;
+  --color-info: #3a6fb8;
+}
+
+:root {
+  color-scheme: light;
+  font-family: "Space Grotesk", "Inter", sans-serif;
+  background:
+    radial-gradient(circle at top, rgba(233, 109, 88, 0.28), transparent 28%),
+    linear-gradient(180deg, #f6efe6 0%, #fcfaf6 52%, #eef4ef 100%);
+  color: #201b19;
+
+  --font-pretendard: "Pretendard Variable", "Pretendard", "Inter", -apple-system,
+    sans-serif;
+  --font-serif: "Noto Serif KR", ui-serif, serif;
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 22px;
+  --r-xl: 32px;
+  --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-soft: cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+code,
+pre {
+  font-family: "IBM Plex Mono", monospace;
+}
+
+.tabular-num,
+.tnum {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition:
+    opacity 0.7s var(--ease-spring),
+    transform 0.7s var(--ease-spring);
+}
+
+.reveal.is-in {
+  opacity: 1;
+  transform: none;
+}

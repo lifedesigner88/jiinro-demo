@@ -1,0 +1,265 @@
+{
+  "session_id": "박세종_20260518",
+  "student_name": "박세종",
+  "generated_at": "2026-05-18T12:00:00+09:00",
+  "source_gap_report_path": "/sample-reports/박세종_20260518/02_gap_report.json",
+  "question_count": 12,
+  "questions": [
+    {
+      "question_id": "wellbeing_focus",
+      "title": "편안함을 느끼는 삶의 조건",
+      "prompt": "삶을 설계할 때 가장 중요하게 보는 조건은 무엇인가요?",
+      "answer_type": "short_text",
+      "required": true,
+      "used_in": [
+        "summary",
+        "world"
+      ],
+      "help_text": "개인의 삶과 일에서 반복해서 중요하게 보는 기준을 적습니다.",
+      "selection_reason": "삶의 미션과 웰빙 방향을 압축하기 위한 질문입니다.",
+      "max_length_guide": "80자 내외"
+    },
+    {
+      "question_id": "sdgs_focus",
+      "title": "자주 눈길이 가는 사회 이슈",
+      "prompt": "교육과 기술로 해결하고 싶은 사회 이슈를 골라 주세요.",
+      "answer_type": "short_text",
+      "required": true,
+      "used_in": [
+        "world",
+        "korea"
+      ],
+      "help_text": "관심 있는 사회 문제와 제품 방향을 연결합니다.",
+      "selection_reason": "서비스의 공공성과 문제의식을 확인하기 위한 질문입니다.",
+      "max_length_guide": "80자 내외"
+    },
+    {
+      "question_id": "life_mission",
+      "title": "오래 붙잡고 싶은 방향",
+      "prompt": "앞으로도 오래 유지하고 싶은 삶과 일의 방향은 무엇인가요?",
+      "answer_type": "long_text",
+      "required": true,
+      "used_in": [
+        "summary",
+        "major"
+      ],
+      "help_text": "짧은 슬로건보다 실제 선택 기준을 적습니다.",
+      "selection_reason": "전체 리포트의 중심 문장을 만들기 위한 질문입니다.",
+      "max_length_guide": "300자 내외"
+    },
+    {
+      "question_id": "life_project",
+      "title": "요즘 가장 해보고 싶은 일",
+      "prompt": "지금 가장 밀고 싶은 프로젝트와 기대하는 변화를 적어 주세요.",
+      "answer_type": "long_text",
+      "required": true,
+      "used_in": [
+        "major",
+        "activity"
+      ],
+      "selection_reason": "현재 실행 중인 프로젝트를 구체화하기 위한 질문입니다.",
+      "response_fields": [
+        {
+          "id": "title",
+          "label": "해보고 싶은 일",
+          "max_length_guide": "40자 내외"
+        },
+        {
+          "id": "goal",
+          "label": "기대하는 변화",
+          "max_length_guide": "100자 내외"
+        }
+      ]
+    },
+    {
+      "question_id": "decade_plan",
+      "title": "시간이 지나도 유지하고 싶은 모습",
+      "prompt": "시기별로 어떤 방향을 유지하고 싶은지 정리해 주세요.",
+      "answer_type": "timeline",
+      "required": true,
+      "used_in": [
+        "major",
+        "roadmap"
+      ],
+      "selection_reason": "성인기 경력 흐름과 장기 목표를 연결하기 위한 질문입니다.",
+      "response_fields": [
+        {
+          "id": "period",
+          "label": "시기",
+          "max_length_guide": "예: 2026~2028"
+        },
+        {
+          "id": "plan",
+          "label": "계획",
+          "max_length_guide": "50자 내외"
+        },
+        {
+          "id": "reason",
+          "label": "이유",
+          "max_length_guide": "80자 내외"
+        }
+      ]
+    },
+    {
+      "question_id": "target_job",
+      "title": "나중에 맡고 싶은 역할",
+      "prompt": "앞으로 어떤 역할로 기억되고 싶은지 적어 주세요.",
+      "answer_type": "long_text",
+      "required": true,
+      "used_in": [
+        "major",
+        "interview"
+      ],
+      "selection_reason": "역할 정체성을 명확히 하기 위한 질문입니다.",
+      "response_fields": [
+        {
+          "id": "title",
+          "label": "역할 또는 직업",
+          "max_length_guide": "30자 내외"
+        },
+        {
+          "id": "description",
+          "label": "끌리는 이유와 하는 일",
+          "max_length_guide": "100자 내외"
+        }
+      ]
+    },
+    {
+      "question_id": "desired_majors",
+      "title": "더 알아보고 싶은 분야 3개",
+      "prompt": "현재 경험과 연결되는 탐구 분야를 3개 고르세요.",
+      "answer_type": "list",
+      "required": true,
+      "used_in": [
+        "major",
+        "books"
+      ],
+      "selection_reason": "추천 학습 트랙과 독서 방향을 만들기 위한 질문입니다.",
+      "response_fields": [
+        {
+          "id": "major",
+          "label": "분야 또는 학과",
+          "max_length_guide": "20자 내외"
+        },
+        {
+          "id": "reason",
+          "label": "끌리는 이유",
+          "max_length_guide": "60자 내외"
+        }
+      ]
+    },
+    {
+      "question_id": "memorable_activity",
+      "title": "시간이 빨리 갔다고 느낀 경험",
+      "prompt": "몰입했던 활동이나 프로젝트를 적어 주세요.",
+      "answer_type": "long_text",
+      "required": true,
+      "used_in": [
+        "activity",
+        "interview"
+      ],
+      "selection_reason": "실제 몰입 경험을 활동 근거로 쓰기 위한 질문입니다.",
+      "max_length_guide": "220자 내외"
+    },
+    {
+      "question_id": "major_reason",
+      "title": "그 분야가 끌리는 이유",
+      "prompt": "교육과 기술, AI, 수학·물리 중 어떤 연결이 가장 끌리나요?",
+      "answer_type": "long_text",
+      "required": true,
+      "used_in": [
+        "major"
+      ],
+      "selection_reason": "전공·진로 선택 이유를 구체화하기 위한 질문입니다.",
+      "max_length_guide": "220자 내외"
+    },
+    {
+      "question_id": "future_study_and_career_plan",
+      "title": "앞으로 넓혀가고 싶은 배움의 흐름",
+      "prompt": "앞으로 어떤 공부와 일을 이어가고 싶은지 적어 주세요.",
+      "answer_type": "long_text",
+      "required": true,
+      "used_in": [
+        "roadmap"
+      ],
+      "selection_reason": "장기 로드맵을 구성하기 위한 질문입니다.",
+      "max_length_guide": "260자 내외"
+    },
+    {
+      "question_id": "memorable_book_and_reason",
+      "title": "생각이 오래 남은 책",
+      "prompt": "오래 남은 책과 그 이유를 적어 주세요.",
+      "answer_type": "long_text",
+      "required": false,
+      "used_in": [
+        "books"
+      ],
+      "selection_reason": "지적 관심사의 뿌리를 보여주기 위한 질문입니다.",
+      "response_fields": [
+        {
+          "id": "book",
+          "label": "책 또는 글 제목",
+          "max_length_guide": "40자 내외"
+        },
+        {
+          "id": "reason",
+          "label": "오래 남은 이유",
+          "max_length_guide": "180자 내외"
+        }
+      ]
+    },
+    {
+      "question_id": "interview_self_pack",
+      "title": "나를 설명하는 장면 모음",
+      "prompt": "강점, 회복 경험, 자기소개, 최근 이슈를 한 번에 정리합니다.",
+      "answer_type": "long_text",
+      "required": true,
+      "used_in": [
+        "interview"
+      ],
+      "selection_reason": "면접과 공개 자기소개 문장을 만들기 위한 질문입니다.",
+      "response_fields": [
+        {
+          "id": "strength_and_weakness",
+          "label": "잘하는 점과 더 키우고 싶은 점",
+          "max_length_guide": "120자 내외"
+        },
+        {
+          "id": "setback_and_recovery",
+          "label": "힘들었던 순간과 다시 움직인 방식",
+          "max_length_guide": "120자 내외"
+        },
+        {
+          "id": "why_select_me",
+          "label": "내가 가진 강점",
+          "max_length_guide": "120자 내외"
+        },
+        {
+          "id": "self_intro",
+          "label": "나를 소개하는 한 단락",
+          "max_length_guide": "120자 내외"
+        },
+        {
+          "id": "final_message",
+          "label": "끝으로 남기고 싶은 말",
+          "max_length_guide": "120자 내외"
+        },
+        {
+          "id": "recent_news",
+          "label": "최근 오래 생각한 이슈",
+          "max_length_guide": "120자 내외"
+        },
+        {
+          "id": "role_model",
+          "label": "닮고 싶은 사람",
+          "max_length_guide": "120자 내외"
+        },
+        {
+          "id": "motto",
+          "label": "자주 떠올리는 문장",
+          "max_length_guide": "60자 내외"
+        }
+      ]
+    }
+  ]
+}

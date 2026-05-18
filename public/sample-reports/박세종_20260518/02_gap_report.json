@@ -1,0 +1,164 @@
+{
+  "session_id": "박세종_20260518",
+  "student_name": "박세종",
+  "generated_at": "2026-05-18T12:00:00+09:00",
+  "items": [
+    {
+      "sheet_name": "세계·방향",
+      "cell": "Q1",
+      "field_id": "wellbeing_focus",
+      "label": "편안함을 느끼는 삶의 조건",
+      "status": "filled_from_hupository",
+      "required": true,
+      "reason": "hupository 공개 프로필, 교육 이력, 프로젝트 데이터에서 확인 가능한 내용으로 채웠습니다.",
+      "candidate_context": [
+        "summary",
+        "world"
+      ]
+    },
+    {
+      "sheet_name": "세계·방향",
+      "cell": "Q2",
+      "field_id": "sdgs_focus",
+      "label": "자주 눈길이 가는 사회 이슈",
+      "status": "filled_from_hupository",
+      "required": true,
+      "reason": "hupository 공개 프로필, 교육 이력, 프로젝트 데이터에서 확인 가능한 내용으로 채웠습니다.",
+      "candidate_context": [
+        "world",
+        "korea"
+      ]
+    },
+    {
+      "sheet_name": "세계·방향",
+      "cell": "Q3",
+      "field_id": "life_mission",
+      "label": "오래 붙잡고 싶은 방향",
+      "status": "filled_from_hupository",
+      "required": true,
+      "reason": "hupository 공개 프로필, 교육 이력, 프로젝트 데이터에서 확인 가능한 내용으로 채웠습니다.",
+      "candidate_context": [
+        "summary",
+        "major"
+      ]
+    },
+    {
+      "sheet_name": "전공·진로",
+      "cell": "Q4",
+      "field_id": "life_project",
+      "label": "요즘 가장 해보고 싶은 일",
+      "status": "filled_from_hupository",
+      "required": true,
+      "reason": "hupository 공개 프로필, 교육 이력, 프로젝트 데이터에서 확인 가능한 내용으로 채웠습니다.",
+      "candidate_context": [
+        "major",
+        "activity"
+      ]
+    },
+    {
+      "sheet_name": "전공·진로",
+      "cell": "Q5",
+      "field_id": "decade_plan",
+      "label": "시간이 지나도 유지하고 싶은 모습",
+      "status": "filled_from_hupository",
+      "required": true,
+      "reason": "hupository 공개 프로필, 교육 이력, 프로젝트 데이터에서 확인 가능한 내용으로 채웠습니다.",
+      "candidate_context": [
+        "major",
+        "roadmap"
+      ]
+    },
+    {
+      "sheet_name": "전공·진로",
+      "cell": "Q6",
+      "field_id": "target_job",
+      "label": "나중에 맡고 싶은 역할",
+      "status": "filled_from_hupository",
+      "required": true,
+      "reason": "hupository 공개 프로필, 교육 이력, 프로젝트 데이터에서 확인 가능한 내용으로 채웠습니다.",
+      "candidate_context": [
+        "major",
+        "interview"
+      ]
+    },
+    {
+      "sheet_name": "전공·진로",
+      "cell": "Q7",
+      "field_id": "desired_majors",
+      "label": "더 알아보고 싶은 분야 3개",
+      "status": "filled_from_hupository",
+      "required": true,
+      "reason": "hupository 공개 프로필, 교육 이력, 프로젝트 데이터에서 확인 가능한 내용으로 채웠습니다.",
+      "candidate_context": [
+        "major",
+        "books"
+      ]
+    },
+    {
+      "sheet_name": "활동·면접",
+      "cell": "Q8",
+      "field_id": "memorable_activity",
+      "label": "시간이 빨리 갔다고 느낀 경험",
+      "status": "filled_from_hupository",
+      "required": true,
+      "reason": "hupository 공개 프로필, 교육 이력, 프로젝트 데이터에서 확인 가능한 내용으로 채웠습니다.",
+      "candidate_context": [
+        "activity",
+        "interview"
+      ]
+    },
+    {
+      "sheet_name": "활동·면접",
+      "cell": "Q9",
+      "field_id": "major_reason",
+      "label": "그 분야가 끌리는 이유",
+      "status": "filled_from_hupository",
+      "required": true,
+      "reason": "hupository 공개 프로필, 교육 이력, 프로젝트 데이터에서 확인 가능한 내용으로 채웠습니다.",
+      "candidate_context": [
+        "major"
+      ]
+    },
+    {
+      "sheet_name": "활동·면접",
+      "cell": "Q10",
+      "field_id": "future_study_and_career_plan",
+      "label": "앞으로 넓혀가고 싶은 배움의 흐름",
+      "status": "filled_from_hupository",
+      "required": true,
+      "reason": "hupository 공개 프로필, 교육 이력, 프로젝트 데이터에서 확인 가능한 내용으로 채웠습니다.",
+      "candidate_context": [
+        "roadmap"
+      ]
+    },
+    {
+      "sheet_name": "활동·면접",
+      "cell": "Q11",
+      "field_id": "memorable_book_and_reason",
+      "label": "생각이 오래 남은 책",
+      "status": "filled_from_hupository",
+      "required": false,
+      "reason": "hupository 공개 프로필, 교육 이력, 프로젝트 데이터에서 확인 가능한 내용으로 채웠습니다.",
+      "candidate_context": [
+        "books"
+      ]
+    },
+    {
+      "sheet_name": "활동·면접",
+      "cell": "Q12",
+      "field_id": "interview_self_pack",
+      "label": "나를 설명하는 장면 모음",
+      "status": "filled_from_hupository",
+      "required": true,
+      "reason": "hupository 공개 프로필, 교육 이력, 프로젝트 데이터에서 확인 가능한 내용으로 채웠습니다.",
+      "candidate_context": [
+        "interview"
+      ]
+    }
+  ],
+  "summary": {
+    "auto_fill_count": 12,
+    "low_confidence_inference_count": 0,
+    "requires_user_answer_count": 0
+  }
+}
